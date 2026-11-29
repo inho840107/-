@@ -23,7 +23,7 @@
 <body>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="이인호의 돈까스 세상, 맨 위로">이인호의 <strong>돈까스 세상</strong><span class="brand-star" aria-hidden="true">✳</span></a>
-    <nav aria-label="주요 메뉴"><a href="#works">작품 보기</a><a href="#palette">무드 팔레트</a></nav>
+    <nav aria-label="주요 메뉴"><a href="#works">작품 보기</a><a href="#game">돈가스 키우기</a><a href="#palette">무드 팔레트</a></nav>
   </header>
   <main id="top">
     <section class="hero" aria-labelledby="hero-title">
@@ -65,6 +65,54 @@
       </div>
     </section>
 
+    <section id="game" class="game-section" aria-labelledby="game-title">
+      <div class="game-heading">
+        <p class="eyebrow">MAKE YOUR OWN TONKATSU</p>
+        <h2 id="game-title">나만의 돈가스 키우기</h2>
+        <p>고기부터 마지막 토핑까지 골라 주세요. 선택할 때마다 접시 위 돈가스가 달라져요.</p>
+      </div>
+      <div class="game-layout">
+        <div class="game-preview" id="game-preview" data-meat="none" data-coat="none" data-fry="none" data-topping="none">
+          <div class="game-preview-top"><span class="game-preview-label">MY TONKATSU</span><span class="game-progress-text" id="game-progress-text" aria-live="polite">성장도 0 / 4</span></div>
+          <div class="game-progress-track" aria-hidden="true"><span id="game-progress-fill"></span></div>
+          <svg class="game-plate" viewBox="0 0 620 440" role="img" aria-labelledby="game-plate-title game-plate-desc">
+            <title id="game-plate-title">내가 키우는 돈가스</title>
+            <desc id="game-plate-desc">아직 재료를 고르지 않은 돈가스 접시</desc>
+            <defs>
+              <filter id="plate-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="15" stdDeviation="14" flood-color="#734c2e" flood-opacity=".19"/></filter>
+              <filter id="cutlet-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="8" flood-color="#633921" flood-opacity=".22"/></filter>
+              <clipPath id="cutlet-clip"><path d="M123 153 C157 119 216 111 287 119 C370 124 430 139 472 179 C501 208 491 258 461 279 C420 309 345 318 270 314 C197 309 139 287 112 249 C91 219 96 177 123 153 Z"/></clipPath>
+            </defs>
+            <ellipse cx="311" cy="380" rx="240" ry="28" fill="#78513a" opacity=".12"/>
+            <ellipse cx="310" cy="220" rx="270" ry="187" fill="#fff9ec" filter="url(#plate-shadow)"/>
+            <ellipse cx="310" cy="220" rx="245" ry="163" fill="#f9ead5" stroke="#e6cfaa" stroke-width="4"/>
+            <ellipse cx="310" cy="220" rx="227" ry="147" fill="#fff9ee"/>
+            <g class="game-rice" aria-hidden="true"><ellipse cx="160" cy="111" rx="69" ry="45" fill="#ead7b6"/><ellipse cx="156" cy="103" rx="65" ry="42" fill="#fffdf2"/><path d="M113 103 l9 -4 m4 18 l8 -3 m5 -25 l7 -5 m11 34 l8 -3 m8 -22 l8 3 m10 12 l7 -4" stroke="#e8e1cc" stroke-width="3" stroke-linecap="round"/></g>
+            <g class="game-salad" aria-hidden="true"><path d="M389 111 C416 75 448 91 453 120 C470 95 505 106 502 137 C523 121 544 143 529 166 C499 181 434 173 390 156 Z" fill="#7c9b59"/><path d="M399 123 C416 93 440 97 445 129 C460 106 490 112 485 145 C507 130 527 146 517 160 C474 171 421 160 399 123 Z" fill="#a5bb72"/><path d="M438 103 l20 47 m18 -29 l-15 33 m42 -19 l-26 19" stroke="#d7e3a4" stroke-width="4" stroke-linecap="round"/></g>
+            <g class="game-cutlet" filter="url(#cutlet-shadow)">
+              <path class="game-cutlet-side" d="M112 233 C145 275 202 307 270 314 C346 321 425 311 462 280 L460 302 C420 335 343 343 267 336 C193 329 137 302 110 264 Z" fill="#9b5b32"/>
+              <path class="game-cutlet-top" d="M123 153 C157 119 216 111 287 119 C370 124 430 139 472 179 C501 208 491 258 461 279 C420 309 345 318 270 314 C197 309 139 287 112 249 C91 219 96 177 123 153 Z" fill="#d8b58b" stroke="#b98955" stroke-width="13" stroke-linejoin="round"/>
+              <g class="crumb-fine" clip-path="url(#cutlet-clip)" fill="#f4d79e" opacity=".8"><circle cx="151" cy="170" r="4"/><circle cx="190" cy="146" r="5"/><circle cx="237" cy="167" r="4"/><circle cx="279" cy="141" r="5"/><circle cx="321" cy="168" r="4"/><circle cx="374" cy="149" r="5"/><circle cx="425" cy="184" r="4"/><circle cx="456" cy="216" r="5"/><circle cx="415" cy="250" r="4"/><circle cx="356" cy="225" r="5"/><circle cx="298" cy="270" r="5"/><circle cx="253" cy="228" r="4"/><circle cx="206" cy="271" r="5"/><circle cx="160" cy="220" r="4"/><circle cx="337" cy="290" r="4"/><circle cx="389" cy="281" r="5"/><circle cx="225" cy="197" r="3"/><circle cx="292" cy="197" r="4"/><circle cx="390" cy="197" r="3"/></g>
+              <g class="crumb-rough" clip-path="url(#cutlet-clip)" fill="#f6d080"><path d="m149 181 10 -10 11 7 -4 13 -15 3Z m50 -36 14 -8 10 12 -8 13 -15 -3Z m71 11 16 -7 9 14 -14 10 -13 -5Z m84 -9 14 -5 8 13 -7 13 -15 -3Z m61 28 14 -7 12 10 -8 15 -17 -3Z m30 58 13 -5 8 14 -12 11 -14 -8Z m-59 28 15 -8 12 11 -7 14 -17 -3Z m-74 7 13 -9 13 10 -6 14 -16 -3Z m-74 -20 15 -8 10 12 -8 12 -15 -2Z m-67 -17 14 -7 11 11 -8 13 -16 -3Z m143 -52 14 -7 12 11 -8 15 -15 -4Z"/></g>
+              <g class="game-cut-lines" clip-path="url(#cutlet-clip)" stroke="#7d4d2d" stroke-width="5" stroke-linecap="round" opacity=".42"><path d="M169 137 C194 181 193 248 178 286"/><path d="M232 122 C252 170 257 249 247 309"/><path d="M302 119 C315 169 320 258 310 315"/><path d="M371 132 C383 181 385 260 378 304"/><path d="M428 153 C440 198 443 250 431 288"/></g>
+              <path class="game-sauce" d="M170 178 C205 148 250 169 281 156 C317 141 347 166 378 159 C411 151 439 176 444 208 C445 226 422 227 411 219 C400 210 388 221 381 233 C368 255 352 246 348 229 C342 204 316 211 302 232 C289 249 271 248 267 230 C261 207 235 214 223 232 C210 250 188 240 190 219 C193 198 174 203 170 178 Z" fill="#733e2a" opacity=".92"/>
+              <g class="game-cheese" fill="#ffdf78"><path d="M189 170 C240 149 272 169 310 157 C348 146 387 153 424 178 L401 218 C368 212 358 224 340 239 L326 218 C306 208 291 225 277 249 L253 220 C231 211 217 228 209 241 Z"/><path d="M209 241 C204 263 222 274 231 255 L253 220 M277 249 C270 273 290 279 299 253 L310 219 M340 239 C339 268 358 271 365 247 L379 219" stroke="#ffdf78" stroke-width="12" stroke-linecap="round" fill="none"/></g>
+            </g>
+            <g class="game-lemon" aria-hidden="true"><circle cx="476" cy="295" r="29" fill="#e9bb60"/><circle cx="476" cy="295" r="23" fill="#fff1aa"/><path d="M476 272 v46 m-20 -23 h40 m-35 -16 31 31 m0 -31 -31 31" stroke="#e7ce6c" stroke-width="3"/></g>
+          </svg>
+          <p class="game-preview-caption" id="game-preview-caption" aria-live="polite">첫 번째 선택을 기다리는 돈가스예요.</p>
+        </div>
+        <div class="game-controls" aria-label="돈가스 만들기 선택">
+          <fieldset class="game-choice"><legend><span>01</span> 고기 고르기</legend><p>두께에 따라 돈가스의 든든함이 달라져요.</p><div class="game-options"><button type="button" data-game-field="meat" data-game-value="thin" aria-pressed="false">얇고 넓게</button><button type="button" data-game-field="meat" data-game-value="thick" aria-pressed="false">두툼하게</button></div></fieldset>
+          <fieldset class="game-choice"><legend><span>02</span> 빵가루 입히기</legend><p>바삭함을 어떤 모습으로 만들까요?</p><div class="game-options"><button type="button" data-game-field="coat" data-game-value="fine" aria-pressed="false">고운 빵가루</button><button type="button" data-game-field="coat" data-game-value="rough" aria-pressed="false">왕바삭 빵가루</button></div></fieldset>
+          <fieldset class="game-choice"><legend><span>03</span> 튀기기</legend><p>튀김옷의 색을 골라 주세요.</p><div class="game-options"><button type="button" data-game-field="fry" data-game-value="golden" aria-pressed="false">노릇하게</button><button type="button" data-game-field="fry" data-game-value="deep" aria-pressed="false">진하게</button></div></fieldset>
+          <fieldset class="game-choice"><legend><span>04</span> 마무리하기</legend><p>마지막 맛과 모양을 완성해요.</p><div class="game-options"><button type="button" data-game-field="topping" data-game-value="plain" aria-pressed="false">기본</button><button type="button" data-game-field="topping" data-game-value="sauce" aria-pressed="false">소스 듬뿍</button><button type="button" data-game-field="topping" data-game-value="cheese" aria-pressed="false">치즈 듬뿍</button></div></fieldset>
+          <div class="game-result" id="game-result" hidden aria-live="polite"><span class="game-result-stamp">완성!</span><h3 id="game-result-title"></h3><p id="game-result-description"></p></div>
+          <button class="game-reset" id="game-reset" type="button">처음부터 다시 키우기</button>
+        </div>
+      </div>
+    </section>
+
     <section id="palette" class="palette-section" aria-labelledby="palette-title">
       <div class="palette-copy"><p class="eyebrow">THE COLOR OF TONKATSU</p><h2 id="palette-title">돈까스를 닮은 색</h2><p>노릇한 튀김옷, 진한 소스, 따뜻한 접시. 돈까스 사진에서 보이는 색으로 포트폴리오를 채웠어요.</p></div>
       <div class="swatches" aria-label="무드보드 색상"><div class="swatch swatch-cream"><span>따뜻한 크림</span><code>#F7F1E7</code></div><div class="swatch swatch-gold"><span>바삭한 황금빛</span><code>#D99A3D</code></div><div class="swatch swatch-sauce"><span>진한 소스</span><code>#5A3525</code></div></div>
@@ -76,5 +124,6 @@
     <div class="dialog-layout"><img class="dialog-image" alt="" /><div class="dialog-copy"><p class="eyebrow">PROJECT DETAIL</p><h2 id="dialog-title"></h2><p class="dialog-summary"></p><p class="dialog-meta"></p><div class="detail-list"><section><h3>설명</h3><p data-detail="description"></p></section><section><h3>만든 이유</h3><p data-detail="why"></p></section><section><h3>사용 방법</h3><p data-detail="how"></p></section><section><h3>고치고 싶은 점</h3><p data-detail="improve"></p></section></div><a class="open-work" target="_blank" rel="noopener noreferrer">작품 열기 ↗</a></div></div>
   </dialog>
   <script src="./script.js"></script>
+  <script src="./game.js"></script>
 </body>
 </html>
