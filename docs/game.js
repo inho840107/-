@@ -46,6 +46,7 @@ function updateGame() {
     gameCaption.textContent = chosen === 4 ? '나만의 돈가스 완성! 다른 선택도 눌러 보세요.' : `${chosen}단계 성장했어요. 다음 재료도 골라 주세요!`;
     gamePlateDescription.textContent = `현재 선택: ${current.join(', ')}`;
   }
+  document.querySelector('#game-3d-stage').setAttribute('aria-label', `${gamePlateDescription.textContent}. 방향키로 접시를 돌려 볼 수 있습니다`);
 
   if (chosen === 4) {
     const meat = game.meat === 'thick' ? '두툼한' : '얇고 바삭한';
@@ -57,6 +58,8 @@ function updateGame() {
   } else {
     gameResult.hidden = true;
   }
+
+  window.dispatchEvent(new CustomEvent('tonkatsu:change', { detail: { ...game } }));
 }
 
 gameButtons.forEach((button) => {

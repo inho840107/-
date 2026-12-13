@@ -17,7 +17,7 @@
   <meta name="twitter:description" content="돈까스 사진 작품을 모은 따뜻한 무드보드 포트폴리오" />
   <meta name="twitter:image" content="https://inho-donkatsu-world.seoulacademy-6165.chatgpt.site/assets/cutlet-set.png" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-  <link rel="stylesheet" href="./style.css?v=game1" />
+  <link rel="stylesheet" href="./style.css?v=game2" />
   <title>이인호의 돈까스 세상 | 포트폴리오</title>
 </head>
 <body>
@@ -75,6 +75,7 @@
         <div class="game-preview" id="game-preview" data-meat="none" data-coat="none" data-fry="none" data-topping="none">
           <div class="game-preview-top"><span class="game-preview-label">MY TONKATSU</span><span class="game-progress-text" id="game-progress-text" aria-live="polite">성장도 0 / 4</span></div>
           <div class="game-progress-track" aria-hidden="true"><span id="game-progress-fill"></span></div>
+          <div class="game-3d-stage" id="game-3d-stage" role="img" aria-label="3D 돈가스 접시. 방향키로 돌려 볼 수 있습니다" tabindex="0"></div>
           <svg class="game-plate" viewBox="0 0 620 440" role="img" aria-labelledby="game-plate-title game-plate-desc">
             <title id="game-plate-title">내가 키우는 돈가스</title>
             <desc id="game-plate-desc">아직 재료를 고르지 않은 돈가스 접시</desc>
@@ -100,6 +101,7 @@
             </g>
             <g class="game-lemon" aria-hidden="true"><circle cx="476" cy="295" r="29" fill="#e9bb60"/><circle cx="476" cy="295" r="23" fill="#fff1aa"/><path d="M476 272 v46 m-20 -23 h40 m-35 -16 31 31 m0 -31 -31 31" stroke="#e7ce6c" stroke-width="3"/></g>
           </svg>
+          <p class="game-drag-hint" id="game-drag-hint" hidden>↔ 손가락이나 마우스로 접시를 돌려 보세요</p>
           <p class="game-preview-caption" id="game-preview-caption" aria-live="polite">첫 번째 선택을 기다리는 돈가스예요.</p>
         </div>
         <div class="game-controls" aria-label="돈가스 만들기 선택">
@@ -124,6 +126,7 @@
     <div class="dialog-layout"><img class="dialog-image" alt="" /><div class="dialog-copy"><p class="eyebrow">PROJECT DETAIL</p><h2 id="dialog-title"></h2><p class="dialog-summary"></p><p class="dialog-meta"></p><div class="detail-list"><section><h3>설명</h3><p data-detail="description"></p></section><section><h3>만든 이유</h3><p data-detail="why"></p></section><section><h3>사용 방법</h3><p data-detail="how"></p></section><section><h3>고치고 싶은 점</h3><p data-detail="improve"></p></section></div><a class="open-work" target="_blank" rel="noopener noreferrer">작품 열기 ↗</a></div></div>
   </dialog>
   <script src="./script.js"></script>
-  <script src="./game.js?v=game1"></script>
+  <script src="./game.js?v=game2"></script>
+  <script type="module" src="./game-3d.js?v=game9"></script>
 </body>
 </html>
