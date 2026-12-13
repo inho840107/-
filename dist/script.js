@@ -1,7 +1,7 @@
 const projects = {
   world: {
     title: '이인호의 돈까스 세상',
-    image: './assets/cutlet-set-upscaled.jpg',
+    image: './assets/cutlet-set-upscaled-v2.jpg',
     alt: '밥과 반찬을 곁들인 돈까스 정식',
     summary: '사진과 따뜻한 색으로 돈까스의 여러 매력을 담은 웹 무드보드',
     description: '다섯 장의 돈까스 사진을 크림색, 황금색, 소스 갈색과 함께 엮은 포트폴리오 웹사이트입니다.',
